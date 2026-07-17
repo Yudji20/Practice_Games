@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Labirinto do Abismo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="topbar" aria-label="Status do jogo">
+        <div>
+          <p class="eyebrow">RPG de labirinto</p>
+          <h1>Labirinto do Abismo</h1>
+        </div>
+        <div class="stats">
+          <span id="difficultyLabel">Dificuldade: -</span>
+          <span id="roomsLabel">Salas: -</span>
+          <span id="stepsLabel">Passos: 0</span>
+        </div>
+      </section>
+
+      <section class="setup-panel" id="setupPanel" aria-label="Escolha de dificuldade">
+        <button class="difficulty" data-mode="1" type="button">
+          <strong>Facil</strong>
+          <span>Labirinto menor, bom para aprender.</span>
+        </button>
+        <button class="difficulty" data-mode="2" type="button">
+          <strong>Medio</strong>
+          <span>Mais salas e caminhos longos.</span>
+        </button>
+        <button class="difficulty" data-mode="3" type="button">
+          <strong>Dificil</strong>
+          <span>Mapa amplo, pouca certeza.</span>
+        </button>
+      </section>
+
+      <section class="board-wrap" aria-label="Mapa do labirinto">
+        <div id="board" class="board"></div>
+      </section>
+
+      <section class="hud" aria-label="Controles">
+        <div class="ability">
+          <p class="eyebrow">Sentido do Abismo</p>
+          <p id="abilityText">Escolha uma dificuldade para comecar.</p>
+        </div>
+
+        <div class="controls">
+          <button type="button" data-action="up" aria-label="Mover para cima">W</button>
+          <button type="button" data-action="left" aria-label="Mover para esquerda">A</button>
+          <button type="button" data-action="down" aria-label="Mover para baixo">S</button>
+          <button type="button" data-action="right" aria-label="Mover para direita">D</button>
+          <button class="wide" type="button" data-action="sense">E</button>
+          <button class="wide ghost" type="button" data-action="reset">Novo jogo</button>
+        </div>
+      </section>
+
+      <p id="message" class="message" role="status"></p>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
